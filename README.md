@@ -83,7 +83,7 @@
 </a>
 
 **[funnest-xyz](https://github.com/funnest-xyz)**<br/>
-<sub>Funnest 서비스와 오픈소스 차트를 만드는 조직</sub>
+<sub>Funnest NPM 다운로드 수 2.3만건 돌파</sub>
 
 <br clear="left"/>
 
