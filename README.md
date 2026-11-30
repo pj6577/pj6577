@@ -31,15 +31,16 @@
   <tr>
     <td width="200" align="center" valign="middle">
       <a href="https://funnest.xyz/">
-        <img src="./assets/products/orza.png" width="200" alt="ORZA — 코인과 상승 화살표를 담은 제품 배너" />
+        <img src="./assets/products/funnest.png" width="200" alt="Funnest — 투자의 모든 순간을 더 재밌게" />
       </a>
     </td>
     <td width="130" valign="middle">
-      <a href="https://funnest.xyz"><b>Funnest</b></a>
+      <a href="https://funnest.xyz"><b>Funnest</b></a><br/>
+      <sub>(구 ORZA)</sub>
     </td>
     <td valign="middle">
-      <b>1만명이 사용하는 트레이딩 터미널.</b><br/>
-      실시간 차트, Real time data 차트 터미널
+      <b>1만 명이 사용하는 트레이딩 터미널.</b><br/>
+      국내주식·해외주식·코인의 실시간 차트를 한 화면에서 보고, 가상 자금으로 모의투자를 연습하는 서비스입니다.
     </td>
   </tr>
   <tr>
@@ -71,6 +72,41 @@
     </td>
   </tr>
   </tbody>
+</table>
+
+<br/>
+
+---
+
+### Organizations & Open Source
+
+<a href="https://github.com/funnest-xyz">
+  <img src="https://github.com/funnest-xyz.png?size=80" width="40" height="40" align="left" alt="funnest-xyz" />
+</a>
+
+**[funnest-xyz](https://github.com/funnest-xyz)**<br/>
+<sub>Funnest 서비스와 오픈소스 차트를 만드는 조직</sub>
+
+<br clear="left"/>
+
+<table>
+  <tr>
+    <td width="320" align="center" valign="middle">
+      <a href="https://github.com/funnest-xyz/funnest-charts">
+        <img src="./assets/opensource/funnest-charts.png" width="320" alt="Funnest Charts — 투자 서비스를 위한 차트" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/funnest-xyz/funnest-charts"><b>funnest-xyz/funnest-charts</b></a><br/>
+      <b>투자 서비스를 위한 오픈소스 금융 차트.</b><br/>
+      TradingView 스타일 트레이딩 차트와 SVG 대시보드 차트 컴포넌트, CLI·MCP를 제공합니다.<br/>
+      iframe 없이 페이지 안에서 동작하고, <code>Datafeed</code> 하나로 어떤 거래소·증권사 데이터든 연결합니다.
+      <br/><br/>
+      <a href="https://www.npmjs.com/package/@funnest/charts"><img src="https://img.shields.io/npm/dt/@funnest/charts?style=flat-square&color=6C4DFF&label=npm%20downloads" alt="npm downloads" /></a>
+      <a href="https://github.com/funnest-xyz/funnest-charts/stargazers"><img src="https://img.shields.io/github/stars/funnest-xyz/funnest-charts?style=flat-square&color=6C4DFF&logo=github" alt="GitHub stars" /></a>
+      <a href="https://charts.funnest.xyz"><img src="https://img.shields.io/badge/docs-charts.funnest.xyz-111111?style=flat-square" alt="Docs" /></a>
+    </td>
+  </tr>
 </table>
 
 <br/>
