@@ -36,11 +36,9 @@
     </td>
     <td width="130" valign="middle">
       <a href="https://funnest.xyz"><b>Funnest</b></a><br/>
-      <sub>(구 ORZA)</sub>
     </td>
     <td valign="middle">
       <b>1만 명이 사용하는 트레이딩 터미널.</b><br/>
-      국내주식·해외주식·코인의 실시간 차트를 한 화면에서 보고, 가상 자금으로 모의투자를 연습하는 서비스입니다.
     </td>
   </tr>
   <tr>
