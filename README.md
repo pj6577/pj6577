@@ -35,11 +35,11 @@
       </a>
     </td>
     <td width="130" valign="middle">
-      <a href="https://funnest.xyz"><b>ORZA</b></a>
+      <a href="https://funnest.xyz"><b>Funnest</b></a>
     </td>
     <td valign="middle">
-      <b>실제 시세로, 부담 없이 투자 연습.</b><br/>
-      실시간 차트를 보며 코인 모의거래와 투자 대회에 참여하는 플랫폼입니다.
+      <b>1만명이 사용하는 트레이딩 터미널.</b><br/>
+      실시간 차트, Real time data 차트 터미널
     </td>
   </tr>
   <tr>
